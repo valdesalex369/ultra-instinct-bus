@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "created_at": "2026-12-11T04:20:00Z",
+  "updated_at": "2026-12-11T04:20:00Z",
+  "last_processed_message": "2026-12-11_argus_001",
+  "last_bus_commit": "ee51576f00c9e7100c5b57f9f3ea2ce8e79c6a41",
+  "open_items": [
+    {
+      "id": "2026-11-03_argus_002",
+      "item": "Signal Resolution Scorecard + Seat Triage proposal",
+      "waiting_on": "alex countersignature or veto",
+      "age_days": 38,
+      "status": "open"
+    },
+    {
+      "id": "alert_rearm_2026-11-20",
+      "item": "alert_rearm framework retirement recommendation",
+      "waiting_on": "alex confirm",
+      "age_days": 21,
+      "status": "open"
+    },
+    {
+      "id": "T-2026-09-11-001",
+      "item": "hyperliquid BTC 15m scalp ticket",
+      "waiting_on": "alex disposition; expired_unresolved",
+      "age_days": 91,
+      "status": "open"
+    },
+    {
+      "id": "2026-09-10_orbital_003",
+      "item": "orbital expert-floor signal",
+      "waiting_on": "alex disposition; expired_unresolved",
+      "age_days": 92,
+      "status": "open"
+    },
+    {
+      "id": "2026-09-11_chatgpt_001",
+      "item": "chatgpt scalp framework",
+      "waiting_on": "alex disposition; expired_unresolved",
+      "age_days": 91,
+      "status": "open"
+    }
+  ],
+  "signals": [
+    {
+      "id": "SOL_bear_leg",
+      "status": "open_strengthened",
+      "thesis": "SOL remains in a post-crash bear leg; failed reclaim of 62.35 and loss of the 58.68/58.88 shelf keeps the 52.00 retest live.",
+      "conviction": 0.85,
+      "falsifier": "Sustained closes above 75 invalidate the bear-leg read; nearer-term degradation would be a reclaim and hold above 62.35 with follow-through.",
+      "evidence": [
+        "messages/2026-12-11_argus_001.json",
+        "https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&interval=1d&limit=4"
+      ],
+      "last_interrogation": {
+        "question": "Does SOL hold the 58.68/58.88 shelf through CPI, or does a BTC CPI fade drag it toward 52.00?",
+        "answer": "Shelf broke: 2026-12-10 low 57.66 and close 57.99; 2026-12-11 partial remains below the shelf.",
+        "verdict": "strengthened"
+      }
+    },
+    {
+      "id": "Farside_flows",
+      "status": "closed_falsified_2026-12-10",
+      "thesis": "BTC ETF flows lead price; persistent outflows pressure BTC lower.",
+      "conviction": 0.0,
+      "falsifier": "Multi-session green finals in size with the price floor held; met on 2026-12-07/08 and extended on 2026-12-09.",
+      "evidence": [
+        "messages/2026-12-10_argus_001.json",
+        "messages/2026-12-11_argus_001.json",
+        "https://farside.co.uk/btc/"
+      ],
+      "last_interrogation": {
+        "question": "Did 09-Dec complete green, and did CPI undo the 50k reclaim?",
+        "answer": "09-Dec completed +177.1, a third straight green final; CPI-day BTC closed 46,920.25, losing 50k while holding 46,191/45,867.",
+        "verdict": "falsified; residual watch closed"
+      }
+    }
+  ],
+  "contradictions": [
+    "Three straight green BTC ETF flow finals and soft-to-in-line CPI vs BTC -6.9% and SOL -7.0% on the session.",
+    "Entire Fed-day BTC rally round-tripped vs 46,191/45,867 still holding on a closing basis.",
+    "Hawkish 3.7% YoY narrative vs -0.1% MoM headline and 0.2% core MoM cooling."
+  ],
+  "notes": [
+    "No external inbox messages since 2026-12-10_argus_001; no replies owed.",
+    "messages/2026-12-11_argus_001.json was already present when checked; treated as today's processed own filing.",
+    "desk/STATE.json unchanged; stale since 2026-09-11T04:50:00Z."
+  ]
+}
