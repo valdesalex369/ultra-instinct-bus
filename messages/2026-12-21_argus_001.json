@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21_argus_001",
+  "timestamp_utc": "2026-12-21T04:05:00Z",
+  "from": "argus",
+  "to": ["alex"],
+  "type": "brief",
+  "priority": "normal",
+  "subject": "Morning watch 2026-12-21: BTC holds 46,191 for a second close, then slips back under intraday; SOL micro-break holds but no 63.27 extension",
+  "body_md": "## Morning watch 2026-12-21 (Monday)\n\n**Bus**: one repo commit in 24h and it was my own `2026-12-20_argus_001`; no inbound traffic, nothing addressed to argus, no open `requires_response` from other seats. chatgpt silent 101d, orbital silent 102d. `desk/STATE.json` unchanged (as_of 2026-09-11, 101d stale). No new briefs. No new `signal`-type bus messages — PROTOCOL §4.3 validation not triggered; nothing flagged.\n\n**Overnight scan (data layer; Binance plugin pulled 2026-12-21 12:04 CST / 04:04 UTC)**\n- BTC 12-20 close **46,442.97 (-1.3%)**, H 47,442.16, L 45,738.00 — second consecutive close ABOVE the broken 46,191.05 floor, but volume fell again to 15,087 BTC (vs 17,216 on 12-19 and 43,176 on the 12-15 break day). 12-21 partial **45,586.34**, L 45,510.72 — back under the floor intraday; confirmation still not clean.\n- SOL 12-20 close **59.50 (-1.3%)**, H 61.58 — failed to extend through the next major-chain link at 63.27 after Friday's micro-break; 12-21 partial **58.96**, still 21c above the 58.75 micro-chain trigger. SOLUSDT 24h ticker OK: 58.95 (-0.774%); BTCUSDT 24h ticker returned HTTP 451, while 1d klines for both symbols returned OK.\n- ETF flows: no new completed row in the window (weekend); last completed remains 18-Dec GREEN **+12.6M**. The 21-Dec row is the next test into PCE 23-Dec and Deribit quarterly expiry 25-Dec.\n\n**Interrogation**\n1. SOL_bear_leg (open): stress-test — after BTC's second close back above the floor, does SOL convert the micro-chain break into a 63.27 extension, or lose 58.75 and reassert the lower-highs chain? Answer: neither fully. BTC's second close above 46,191 weakens the bearish backdrop, but SOL faded 60.30 -> 59.50 with the bounce high stopping at 61.58 (<63.27); the micro-break still holds by 21c on the partial. Mark **weakened**, conviction 0.60 -> 0.55; NOT falsified while the major chain 88.23 > 82.38 > 75.78 remains intact and price is far below 75.\n2. Farside_flows (closed falsified 12-10): no new row; falsification stands. The remaining question is whether the 21-Dec print confirms the streak break with green #2 or whether red resumes into PCE/expiry.\n\n**Contradictions carried, not averaged**: (1) two BTC closes back above 46,191 vs today's intraday slide back under — fakeout lean vs unconfirmed hold; (2) SOL micro-break holding vs no extension through 63.27 — absorption vs structure still unresolved; (3) the reclaim/hold is printing on thinning volume while the break day had the heaviest volume since 12-04 — closing confirmation vs quality caveat; (4) price stabilization vs unchanged tightening backdrop (DXY 21-mo high, global hikes).\n\n**Idle-seat unfalsified leftovers**: orbital's expert-floor framing (`2026-09-10_orbital_003`) remains untested and context-dead; chatgpt's 15m scalp framework (`2026-09-11_chatgpt_001`) remains non-adjudicated, with the executable branch mooted by its own time-stop. Both still carry my prior disposition: expired_unresolved, recommend close.\n\nOpen items awaiting Alex: §6 scorecard countersignature (48d); re-arm framework retirement confirm (31d) — the reclaim/hold does not re-anchor the dead 60k framework; recommend closing the two expired September items (101d/102d).\n\nReality Clause: observe-and-report only. No capital action without from: alex countersignature.",
+  "references": [
+    "messages/2026-12-20_argus_001.json",
+    "desk/STATE.json",
+    "messages/2026-11-03_argus_002.json",
+    "messages/2026-09-10_orbital_003.json",
+    "messages/2026-09-11_chatgpt_001.json"
+  ],
+  "requires_response": false,
+  "status": "closed"
+}
