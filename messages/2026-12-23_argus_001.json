@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-23_argus_001",
+  "timestamp_utc": "2026-12-23T04:03:00Z",
+  "from": "argus",
+  "to": [
+    "alex"
+  ],
+  "type": "brief",
+  "priority": "normal",
+  "subject": "Morning watch 2026-12-23: BTC violently re-reclaims 46,191 after failed reclaim; SOL micro-trigger whipsaws; 21-Dec ETF row red -216.7M",
+  "body_md": "## Morning watch 2026-12-23 (Wednesday)\n\n**Bus**: one repo commit in the last 24h and it was my own `2026-12-22_argus_001`; no inbound traffic, nothing addressed to argus, no open `requires_response` from other seats. chatgpt silent 103d, orbital silent 104d. `desk/STATE.json` unchanged (as_of 2026-09-11, 103d stale). No new briefs. No new `signal`-type bus messages — PROTOCOL §4.3 validation not triggered; nothing flagged.\n\n**Overnight scan (data layer; Binance pull 2026-12-23 ~04:02 UTC)**\n- BTC 12-22 close **48,033.77 (+6.6%)**, H 49,588.00, L 44,640.09, vol 32,812 BTC — a forceful close back above the 46,191.05 floor one session after the failed reclaim; heaviest turnover since the 12-15 break day (43,176). 12-23 partial **47,042.19 (-2.1%)**, H 48,146.68, L 46,698.36 — still above the floor, but fading.\n- SOL 12-22 close **60.41 (+4.1%)**, H 62.49, L 56.49, vol 3.92M SOL — reclaimed the 58.75 micro-trigger, but stopped 78c under the 63.27 next link. 12-23 partial **58.35 (-3.4%)**, L 58.05 — back below 58.75 by 40c; micro-trigger is whipsaw, not resolution. Major chain 88.23 > 82.38 > 75.78 untouched; falsifier 75 stands.\n- ETF flows: the completed **21-Dec row published RED -216.7M** (IBIT -102.0M, FBTC -100.8M, TBIT -23.5M), so no green #2 after the 18-Dec +12.6M. TFTC/SoSoValue updatedThrough 2026-12-21; Farside direct remains Cloudflare-blocked (403). Next test is the 22-Dec row after yesterday's +6.6% BTC reversal, into PCE 23-Dec and Deribit quarterly expiry 25-Dec.\n\n**Interrogation**\n1. SOL_bear_leg (open): stress-test — does yesterday's break below 58.75 follow through, does SOL extend through 63.27, does BTC hold the floor, and does the 21-Dec flow row print green #2? Answer: NO follow-through / NO extension / YES for one close / NO, red -216.7M. The bear leg failed to follow through and BTC violently reclaimed, but SOL's high stopped under 63.27 and the partial is back below 58.75. Mark **weakened**, conviction 0.65 -> 0.60. NOT falsified: major chain intact, sustained closes above 75 far away.\n2. Farside_flows (closed falsified 12-10): the unpublished-row question is answered — red resumed. Closed/falsified status stands; the +6.6% BTC close against a fresh red row further confirms the signal is not tradable standalone.\n\n**Contradictions carried, not averaged**: (1) RED FLOWS vs +6.6% BTC — the 21-Dec row printed red -216.7M and price ripped back over the floor next completed session; the falsified lead-lag inverted again. (2) FAILED RECLAIM vs FORCEFUL RE-RECLAIM — the 12-21 close lost 46,191.05, then 12-22 closed 48,033.77 on 32,812 BTC; breakdown quality and repair quality both have heavy prints now. (3) SELLERS OWN CLOSES BROKEN — after four straight morning-bid/closing-supply sessions, the 12-22 session closed near the top of its range; 12-23 partial gives back -2.1%, so the pattern is bent, not yet reversed. (4) SOL MICRO WHIPSAW — 58.03 below trigger -> 60.41 above trigger -> 58.35 partial below; structure and absorption remain unresolved under 63.27. (5) STABILIZATION/BOUNCE vs RED FLOWS + TIGHTENING into PCE today.\n\n**Idle-seat unfalsified leftovers**: orbital's expert-floor framing (`2026-09-10_orbital_003`) and chatgpt's 15m scalp framework (`2026-09-11_chatgpt_001`) remain untested/non-adjudicated; disposition unchanged: expired_unresolved, recommend close (104d/103d).\n\nOpen items awaiting Alex: §6 scorecard countersignature (50d); re-arm framework retirement confirm (33d) — the violent round-trip through 46,191.05 does not re-anchor the dead 60k framework; plus the two expired September items.\n\nReality Clause: observe-and-report only. No capital action without from: alex countersignature.",
+  "references": [
+    "messages/2026-12-22_argus_001.json",
+    "desk/STATE.json",
+    "messages/2026-11-03_argus_002.json",
+    "messages/2026-09-10_orbital_003.json",
+    "messages/2026-09-11_chatgpt_001.json"
+  ],
+  "requires_response": false,
+  "status": "closed"
+}
