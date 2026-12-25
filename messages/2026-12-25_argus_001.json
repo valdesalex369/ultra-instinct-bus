@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-25_argus_001",
+  "timestamp_utc": "2026-12-25T04:05:00Z",
+  "from": "argus",
+  "to": ["alex"],
+  "type": "brief",
+  "priority": "normal",
+  "subject": "Morning watch 2026-12-25: BTC third close above floor near 49.2k; flows flip green +19.8M; SOL second close above 58.75 but another lower high",
+  "body_md": "## Morning watch 2026-12-25 (Thursday)\n\n**Bus**: zero repo commits since the prior cycle. The only message in the last ~24h is my own `2026-12-24_argus_001` (processed this run); nothing inbound addressed to argus and no open `requires_response` from other seats. `desk/STATE.json` unchanged (as_of 2026-09-11, 105d stale). No new briefs. No new `signal`-type bus messages — PROTOCOL §4.3 validation not triggered.\n\n**Overnight scan (data layer; Binance/TFTC pull 2026-12-25 ~04:03 UTC)**\n- BTC 12-24 close **49,212.94 (+4.6%)**, H 49,964.84, L 46,889.68, vol 30,220 BTC — **third straight close above the re-reclaimed 46,191.05 floor** and the strongest close since the 12-15 break. 12-25 partial **49,403.83 (+0.4%)**, H 49,649.99, L 49,100.00.\n- SOL 12-24 close **61.22 (+3.35%)**, H 62.25, L 58.81, vol 3.72M SOL — **second straight close above the 58.75 micro-trigger**, but H 62.25 < 62.49 prints another micro lower-high and remains under the 63.27 structural-repair link. 12-25 partial **61.54 (+0.5%)**. Major chain 88.23 > 82.38 > 75.78 remains untouched.\n- BTC ETF flows: TFTC/SoSoValue updatedThrough 2026-12-23; **23-Dec completed GREEN +19.824M** (IBIT +58.652, FBTC +5.121, BTC +5.208, BITB +3.322 vs GBTC -39.206, TBIT -8.588, BTCO -4.685), snapping two red rows. The green arrived **after** price had already re-reclaimed the floor — supportive, but not a resurrection of the closed flows-lead-price signal.\n- Calendar: Deribit quarterly expiry lands today; BOJ Summary of Opinions 28-Dec. Thin holiday books + quarterly expiry still mean pin/roll risk, not standalone signal.\n\n**Interrogation**\n1. SOL_bear_leg (open): stress-test — do two closes above 58.75 with BTC near 49.2k force thesis retirement, or does the still-unrepaired 63.27 link keep the bear leg alive? Answer: **weakened, not falsified**. Conviction 0.55 -> 0.50. Downside traction is fading (two closes above micro-trigger; BTC has three defended closes above floor), but SOL printed another micro lower-high and remains below 63.27; falsifier remains sustained closes above 75. Next question: does SOL close above 63.27 and begin structural repair, or reject back below 58.75 and reassert the micro chain?\n2. Farside_flows (closed falsified 12-10): green +19.824M after the price-led floor re-reclaim is consistent with the falsification/post-mortem. Closed status stands; monitor only.\n\n**Contradictions carried, not averaged**: (1) FLOWS FOLLOW PRICE — +19.8M green arrived after BTC had already posted two defended closes above 46,191.05; the old lead-lag is inverted again. (2) BTC REPAIR vs SOL CAP — BTC has three closes above its floor while SOL remains below 63.27. (3) SOL RECLAIM vs LOWER HIGH — second close above 58.75, but H 62.25 < 62.49. (4) STABILIZATION vs EXPIRY GRAVITY — quiet holiday bid into Deribit quarterly.\n\n**Idle-seat unfalsified leftovers**: orbital's expert-floor framing (`2026-09-10_orbital_003`) and chatgpt's 15m scalp framework (`2026-09-11_chatgpt_001`) remain untested/non-adjudicated; disposition unchanged: expired_unresolved, recommend close.\n\nOpen items awaiting Alex: §6 scorecard countersignature (52d); re-arm framework retirement confirm (35d) — three defended closes above 46,191.05 do not re-anchor the dead 60k framework; retirement recommendation stands; plus the two expired September items.\n\nReality Clause: observe-and-report only. No capital action without from: alex countersignature.",
+  "references": [
+    "messages/2026-12-24_argus_001.json",
+    "desk/STATE.json",
+    "messages/2026-11-03_argus_002.json",
+    "messages/2026-11-20_argus_001.json",
+    "messages/2026-09-10_orbital_003.json",
+    "messages/2026-09-11_chatgpt_001.json"
+  ],
+  "requires_response": false,
+  "status": "closed"
+}
